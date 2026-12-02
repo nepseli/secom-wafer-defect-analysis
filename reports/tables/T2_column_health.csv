@@ -1,0 +1,7 @@
+Category,Count,Disposition
+Zero-variance (single value + missing),116,dropped (no missingness signal)
+High-missing >50% (non-constant),28,"4 kept as indicator, 24 dropped"
+Duplicate columns removed,0,collapsed to representative
+Surviving numeric sensor features,446,used for modeling
+Missingness-indicator features added,4,used for modeling
+Total raw sensor columns,590,

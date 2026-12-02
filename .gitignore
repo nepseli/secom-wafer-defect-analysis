@@ -1,0 +1,22 @@
+# Regenerable cache -- run `python src/01_clean.py` to recreate.
+# Deliberately excluded: shipping a pickle in a public repo means anyone
+# who clones it unpickles arbitrary bytes to use it; regenerating from the
+# raw CSV costs a few seconds and avoids that entirely.
+data/clean/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/

@@ -1,0 +1,11 @@
+,value
+Raw shape (rows x cols),1567 x 590 sensors
+Clean shape (rows x features),1567 x 450
+Class counts,"pass=1463, fail=104"
+Fail (base) rate,0.0664 (6.64%)
+Imbalance ratio (pass:fail),14.1 : 1
+Raw missing rate (overall),4.54%
+Remaining missing rate (clean),1.54%
+Timestamps repaired (day/month swap),446
+Time span (repaired),2008-07-08 00:51:00 to 2008-10-17 06:07:00
+Duplicate rows,0

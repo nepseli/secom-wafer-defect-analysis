@@ -1,0 +1,48 @@
+{
+  "raw_shape": [
+    1567,
+    592
+  ],
+  "timestamps_repaired": 446,
+  "timestamps_unparseable_after_repair": 0,
+  "time_span": [
+    "2008-07-08 00:51:00",
+    "2008-10-17 06:07:00"
+  ],
+  "class_counts": {
+    "pass_0": 1463,
+    "fail_1": 104
+  },
+  "fail_rate": 0.06636885768985322,
+  "zero_variance_columns_total": 116,
+  "zero_variance_truly_constant_no_missing": 0,
+  "zero_variance_single_value_plus_missing": 116,
+  "zero_variance_kept_as_missing_indicator": [],
+  "duplicate_column_groups": 0,
+  "duplicate_columns_removed": 0,
+  "high_missing_columns_total": 28,
+  "high_missing_kept_as_indicator": [
+    {
+      "col": "72",
+      "p_value": 0.001009994763116144
+    },
+    {
+      "col": "73",
+      "p_value": 0.001009994763116144
+    },
+    {
+      "col": "345",
+      "p_value": 0.001009994763116144
+    },
+    {
+      "col": "346",
+      "p_value": 0.001009994763116144
+    }
+  ],
+  "high_missing_dropped_entirely": 24,
+  "clean_shape": [
+    1567,
+    452
+  ],
+  "remaining_missing_rate": 0.015412323619088137
+}

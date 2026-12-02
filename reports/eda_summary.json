@@ -1,0 +1,39 @@
+{
+  "n_bh_significant_sensors": 25,
+  "n_total_sensors": 446,
+  "n_effective_independent_clusters_r09": 250,
+  "n_pcs_for_80pct_variance": 1,
+  "n_extreme_outlier_sensors_rz10": 269,
+  "top6_sensors": [
+    {
+      "sensor": "59",
+      "cohens_d": 0.6340874133893363,
+      "p_value": 5.181700678990719e-11
+    },
+    {
+      "sensor": "103",
+      "cohens_d": 0.6142062215718029,
+      "p_value": 9.434705888491172e-09
+    },
+    {
+      "sensor": "510",
+      "cohens_d": 0.5332252858046409,
+      "p_value": 3.4203229939931224e-06
+    },
+    {
+      "sensor": "348",
+      "cohens_d": 0.529700830845692,
+      "p_value": 0.0014961076447385093
+    },
+    {
+      "sensor": "431",
+      "cohens_d": 0.48500977453978167,
+      "p_value": 0.0027357942430629805
+    },
+    {
+      "sensor": "434",
+      "cohens_d": 0.4496770233158411,
+      "p_value": 0.020401528714935613
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "scores": {
+    "pr_auc": {
+      "mean": 0.20703118752549363,
+      "std": 0.06729991364137414
+    },
+    "roc_auc": {
+      "mean": 0.7400900329274728,
+      "std": 0.049144090104443115
+    },
+    "recall_at_10pct": {
+      "mean": 0.3071428571428571,
+      "std": 0.09653873777482519
+    },
+    "ber": {
+      "mean": 0.36300488234940526,
+      "std": 0.03549401408652117
+    },
+    "mcc": {
+      "mean": 0.20326101283149303,
+      "std": 0.0660439300986903
+    }
+  },
+  "best_params_per_fold": [
+    {
+      "clf__n_estimators": 300,
+      "clf__min_samples_leaf": 4,
+      "clf__max_features": "log2",
+      "clf__max_depth": 4
+    },
+    {
+      "clf__n_estimators": 300,
+      "clf__min_samples_leaf": 4,
+      "clf__max_features": "log2",
+      "clf__max_depth": 4
+    },
+    {
+      "clf__n_estimators": 500,
+      "clf__min_samples_leaf": 2,
+      "clf__max_features": 0.3,
+      "clf__max_depth": 6
+    },
+    {
+      "clf__n_estimators": 200,
+      "clf__min_samples_leaf": 4,
+      "clf__max_features": 0.3,
+      "clf__max_depth": 6
+    },
+    {
+      "clf__n_estimators": 500,
+      "clf__min_samples_leaf": 2,
+      "clf__max_features": 0.3,
+      "clf__max_depth": 6
+    }
+  ]
+}
